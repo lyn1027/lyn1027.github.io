@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>김채린의 포트폴리오</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="profile-img-box">
+            <img src="images/profile.jpg" alt="김채린 프로필">
+        </div>
+        <h1>안녕하세요, 프론트엔드 개발자 김채린입니다.</h1>
+        <p>디테일의 차이를 만드는 것을 즐기는 개발자입니다.</p>
+    </header>
+
+    <nav class="tab-menu">
+        <button class="tab-btn active" onclick="openTab(event, 'about')"># About Me</button>
+        <button class="tab-btn" onclick="openTab(event, 'skills')"># Skills</button>
+        <button class="tab-btn" onclick="openTab(event, 'projects')"># Projects</button>
+        <button class="tab-btn" onclick="openTab(event, 'contact')"># Contact</button>
+    </nav>
+
+    <main>
+        <section id="about" class="tab-content" style="display: block;">
+            <h2>About Me</h2>
+            <p>
+                안녕하세요! 부산에 거주하는 22살 김채린입니다.<br><br>
+                처음에는 과제로 시작했지만, 코드를 작성하며 결과물을 만들어내는 과정에서 큰 즐거움을 느꼈습니다.
+                특히 작은 디테일을 수정하며 완성도를 높이는 작업에 흥미를 느낍니다.<br><br>
+                "야무지게" 배우고 성장하여 사용자에게 즐거움을 주는 웹사이트를 만들고 싶습니다.
+            </p>
+        </section>
+
+        <section id="skills" class="tab-content">
+            <h2>Skills</h2>
+            
+            <div class="skill-wrapper">
+                <div class="skill-category">
+                    <h3>Frontend Development</h3>
+                    <div class="skill-box">
+                        <span class="skill-name">
+                            <i class="fab fa-html5" style="color: #e34c26;"></i> 
+                            <i class="fab fa-css3-alt" style="color: #264de4;"></i> 
+                            HTML5 / CSS3
+                        </span>
+                        <div class="progress-bg">
+                            <div class="progress-bar" style="width: 90%;"></div>
+                        </div>
+                    </div>
+                    <div class="skill-box">
+                        <span class="skill-name">
+                            <i class="fab fa-js-square" style="color: #f7df1e;"></i> 
+                            JavaScript (Basic)
+                        </span>
+                        <div class="progress-bg">
+                            <div class="progress-bar" style="width: 50%;"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Tools & Collaboration</h3>
+                    <div class="skill-box">
+                        <span class="skill-name">
+                            <i class="fab fa-git-alt" style="color: #f05032;"></i> 
+                            <i class="fab fa-github" style="color: #333;"></i> 
+                            Git / GitHub
+                        </span>
+                        <div class="progress-bg">
+                            <div class="progress-bar" style="width: 70%;"></div>
+                        </div>
+                    </div>
+                    <div class="skill-box">
+                        <span class="skill-name">
+                            <i class="fas fa-code" style="color: #007acc;"></i> 
+                            VS Code
+                        </span>
+                        <div class="progress-bg">
+                            <div class="progress-bar" style="width: 85%;"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Keywords</h3>
+                    <ul class="tag-list">
+                        <li>UI/UX Design</li>
+                        <li>Responsive Web</li>
+                        <li>Detail-Oriented</li>
+                        <li>Communication</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="tab-content">
+            <h2>Projects</h2>
+            
+            <div class="project-card">
+                <h3>📂 개인 이력서 웹사이트</h3>
+                <p style="margin-bottom: 15px;">HTML/CSS를 활용하여 제작한 첫 번째 자기소개 페이지입니다.</p>
+
+                <h4>💻 Result</h4>
+                <div class="browser-frame">
+                    <img src="images/project1.png" alt="결과물 캡처">
+                </div>
+
+                <h4 style="margin-top: 30px;">📝 Code Review</h4>
+                <p class="sub-text">시멘틱 태그를 사용하여 구조를 잡고, CSS Flexbox로 레이아웃을 정렬했습니다.</p>
+                
+                <div class="code-frame">
+                    <div class="code-header">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                        <span class="file-name">style.css</span>
+                    </div>
+                    <img src="images/code1.png" alt="코드 캡처">
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="tab-content">
+            <h2>Contact</h2>
+            <div class="contact-card" style="cursor: pointer;" onclick="copyEmail()">
+                    <div class="icon-circle">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <div class="contact-info">
+                        <span class="type">Email</span>
+                        <span class="value" id="my-email">cr041027@gmail.com</span>
+                        <span style="font-size: 0.7rem; color: #0056b3;">(Click to Copy)</span>
+                    </div>
+                </div>
+
+                <a href="https://www.instagram.com/moi_yo_io/" target="_blank" class="contact-card">
+                    <div class="icon-circle">
+                        <i class="fab fa-instagram"></i>
+                    </div>
+                    <div class="contact-info">
+                        <span class="type">Instagram</span>
+                        <span class="value">@moi_yo_io</span>
+                    </div>
+                </a>
+
+                <a href="https://github.com/lyn1027" target="_blank" class="contact-card">
+                    <div class="icon-circle">
+                        <i class="fab fa-github"></i>
+                    </div>
+                    <div class="contact-info">
+                        <span class="type">GitHub</span>
+                        <span class="value">github.com/lyn1027</span>
+                    </div>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 Kim Chae Rin. All rights reserved.</p>
+    </footer>
+
+    <script>
+        function openTab(evt, tabName) {
+            var i, tabcontent, tablinks;
+            tabcontent = document.getElementsByClassName("tab-content");
+            for (i = 0; i < tabcontent.length; i++) {
+                tabcontent[i].style.display = "none";
+            }
+            tablinks = document.getElementsByClassName("tab-btn");
+            for (i = 0; i < tablinks.length; i++) {
+                tablinks[i].className = tablinks[i].className.replace(" active", "");
+            }
+            document.getElementById(tabName).style.display = "block";
+            evt.currentTarget.className += " active";
+        }
+        function copyEmail() {
+            const email = "cr041027@gmail.com";
+            navigator.clipboard.writeText(email).then(() => {
+                alert("이메일 주소가 복사되었습니다! \n(cr041027@gmail.com)");
+            }).catch(err => {
+                alert("복사에 실패했습니다. 직접 복사해주세요.");
+            });
+        }
+    </script>
+</body>
+</html>
